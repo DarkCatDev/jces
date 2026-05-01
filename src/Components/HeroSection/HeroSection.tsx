@@ -15,7 +15,7 @@ interface HeroSectionProps {
 export default function HeroSection({
   eyebrow = "Welcome to JCES Website",
   headline = "One Family, One Home. Come Let's Learn as One",
-  subheadline = "Where small thing happens and great beginnings start. Ang pinanggalingan na babalikbalkan.",
+  subheadline = "Where small thing happens and great beginnings start. Ang pinanggalingan na babalikbalikan.",
   primaryCta = { label: "Enroll Now", href: "#" },
   secondaryCta = { label: "Learn More", href: "#" },
   imageSrc,
