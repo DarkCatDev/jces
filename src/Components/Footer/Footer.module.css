@@ -1,0 +1,153 @@
+.footer {
+  background: #219f34;
+  color: #d1d5db;
+  padding: 3.5rem 0 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.top {
+  display: flex;
+  gap: 4rem;
+  padding-bottom: 3rem;
+  border-bottom: 1px solid #1f2937;
+}
+
+.brand {
+  flex: 0 0 240px;
+}
+
+.siteName {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1f2937;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #000000;
+  font-family: cursive;
+  font-style: italic;
+}
+
+.socials {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  justify-content: center;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #1f2937;
+  color: #9ca3af;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.15s, color 0.15s;
+}
+
+.socials a:hover {
+  background: #374151;
+  color: #ffffff;
+}
+
+.columns {
+  flex: 1;
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.column {
+  flex: 1;
+  min-width: 120px;
+}
+
+.columnHeading {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1f2937;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.columnLinks {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.columnLink {
+  font-size: 0.875rem;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.columnLink:hover {
+  color: #ffffff;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 0;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.copyright {
+  font-size: 0.8rem;
+  color: #061e4e;
+  margin: 0;
+}
+
+.legal {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.legal a {
+  font-size: 0.8rem;
+  color: #061e4e;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.legal a:hover {
+  color: #d1d5db;
+}
+
+@media (max-width: 768px) {
+  .top {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .brand {
+    flex: none;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
